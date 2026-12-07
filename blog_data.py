@@ -25,7 +25,7 @@ POSTS = [
         "category": "Entrevistas",
         "reading_time": "3 min de lectura",
         "published_at": "2026-08-18",
-        "image": "img/blog/entrevistas-2026.svg",
+        "image": "img/blog/entrevistas-2026.jpg",
         "body": "\n\n".join([
             "En 2026 una entrevista con un headhunter ya no se trata de repasar el currículum en voz alta. Para cuando alguien llega a esa conversación, su experiencia y sus referencias ya fueron revisadas de antemano; lo que el reclutador busca en la sala es todo lo que un papel no puede mostrar: cómo piensa la persona, cómo se conduce bajo presión y qué tan real es lo que dice.",
             "Lo primero que se evalúa es la conexión, no la respuesta perfecta. Un candidato que genera confianza, que muestra su valor con naturalidad y que realmente escucha la pregunta antes de contestar deja mejor impresión que alguien con respuestas memorizadas de manual. La madurez con la que se habla de experiencias pasadas también dice mucho: explicar una salida difícil sin caer en el reclamo o el papel de víctima es, para muchos headhunters, una señal más confiable que cualquier logro en el CV.",
@@ -41,7 +41,7 @@ POSTS = [
         "category": "Mercado laboral",
         "reading_time": "3 min de lectura",
         "published_at": "2026-08-18",
-        "image": "img/blog/rotacion-mexico.svg",
+        "image": "img/blog/rotacion-mexico.jpg",
         "body": "\n\n".join([
             "México vive una paradoja incómoda: nunca había habido tanta necesidad de contratar y, al mismo tiempo, nunca había sido tan difícil quedarse con la gente correcta. Las empresas compiten por talento en un mercado donde encontrar a alguien calificado ya es complicado, y retenerlo una vez contratado lo es todavía más.",
             "Las cifras de rotación lo confirman. Distintos estudios de universidades y agencias de recursos humanos ubican la rotación de personal en México entre las más altas de América Latina, con tasas que van de un 17% general hasta arriba de 24% según el sector, y que en manufactura pueden llegar a superar el 30% anual. Con niveles de desempleo bajos, cada vacante que se abre por una renuncia tarda más en cubrirse y cuesta más resolverla bien.",
@@ -57,7 +57,7 @@ POSTS = [
         "category": "Beneficios",
         "reading_time": "3 min de lectura",
         "published_at": "2026-08-18",
-        "image": "img/blog/beneficios-headhunter.svg",
+        "image": "img/blog/beneficios-headhunter.jpg",
         "body": "\n\n".join([
             "Una vacante clave que sigue abierta no es un problema que espera en silencio: cuesta dinero todos los días, aunque no aparezca como un renglón claro en ningún estado de resultados. Es una de las razones por las que cada vez más empresas en México dejan de ver al headhunting como un gasto y empiezan a tratarlo como lo que realmente es, una forma de proteger tiempo y dinero que de otra forma se pierden sin que nadie lo note a tiempo.",
             "El costo de una posición vacante casi nunca se limita al sueldo que se ahorra mientras nadie la ocupa. Las decisiones que dependían de esa persona se atrasan, el trabajo se reparte entre un equipo que ya tenía su carga completa, los tiempos de respuesta se alargan y, en puestos comerciales u operativos, se pierden oportunidades concretas de negocio. Con el tiempo, ese desgaste también eleva el riesgo de que alguien más del equipo termine renunciando por la carga extra, lo que convierte una sola vacante en dos.",
