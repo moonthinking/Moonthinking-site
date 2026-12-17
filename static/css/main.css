@@ -1,3 +1,10 @@
+/* === Fotos 5 (17 dic 2026): mismo difuminado de Quiero contratar en portadas azules (Inicio, Nosotros, Soluciones, Envia tu CV) === */
+html body:has(.mv-grid)>section.subhero:not(#_){background:linear-gradient(90deg,rgba(10,31,68,.85) 0%,rgba(10,31,68,.85) 35%,rgba(10,31,68,.5) 100%),url(https://images.unsplash.com/photo-1573497491208-6b1acb260507?w=2000&q=80&auto=format&fit=crop) center 40%/cover no-repeat}
+html body:has(.sol-subnav)>section.subhero:not(#_){background:linear-gradient(90deg,rgba(10,31,68,.85) 0%,rgba(10,31,68,.85) 35%,rgba(10,31,68,.5) 100%),url(https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=2000&q=80&auto=format&fit=crop) center 40%/cover no-repeat}
+html body section.form-hero:not(#_){background:linear-gradient(90deg,rgba(10,31,68,.85) 0%,rgba(10,31,68,.85) 35%,rgba(10,31,68,.5) 100%),url(https://images.unsplash.com/photo-1686771416282-3888ddaf249b?w=2000&q=80&auto=format&fit=crop) center 40%/cover no-repeat}
+html body .hero.hero-split .hero-left:not(#_){background:linear-gradient(90deg,rgba(10,31,68,.85) 0%,rgba(10,31,68,.85) 40%,rgba(10,31,68,.5) 100%)}
+html body .hero.hero-split .hero-right:not(#_){background:linear-gradient(90deg,rgba(18,179,233,.62) 0%,rgba(18,179,233,.4) 100%)}
+
 /* === Fotos 4 (17 dic 2026): Quiero contratar, portada sala de juntas + foto tenue en Inicia tu busqueda === */
 html body:has(.guarantee)>section.subhero:not(#_){background:linear-gradient(90deg,rgba(10,31,68,.85) 0%,rgba(10,31,68,.85) 35%,rgba(10,31,68,.5) 100%),url(https://images.unsplash.com/photo-1573164574572-cb89e39749b4?w=2000&q=80&auto=format&fit=crop) center 75%/cover no-repeat}
 html body:has(.guarantee)>section.section:nth-child(3):not(#_){position:relative;overflow:hidden}
